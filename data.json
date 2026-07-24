@@ -1,0 +1,21 @@
+{
+  "siteName": "Tecno Gamer",
+  "heroMessage": "Ultimate PC Gaming Hub 2026",
+  "latestArticles": [
+    {
+      "title": "Top RTX 50-Series Rigs",
+      "category": "Hardware",
+      "excerpt": "Exploring the best PC builds for the new GPU era."
+    },
+    {
+      "title": "Cyberpunk: Phantom Liberty 2 Update",
+      "category": "News",
+      "excerpt": "New ray-tracing features just dropped for PC players."
+    },
+    {
+      "title": "Custom Water Cooling Guide",
+      "category": "Tutorial",
+      "excerpt": "Everything you need to know about loops and pumps."
+    }
+  ]
+}
